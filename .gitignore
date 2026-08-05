@@ -1,0 +1,28 @@
+# virtual environments
+.venv/
+venv/
+env/
+
+# python
+__pycache__/
+*.py[cod]
+
+# the simulator binary (~300 MB, download it with the link in the README)
+simulator/
+
+# recorded dataset (too large for git, each member records their own)
+data/IMG/
+data/driving_log.csv
+data/balanced_log.csv
+
+# NOTE: models/model.keras (~3 MB) and outputs/*.png are intentionally NOT
+# ignored, they are part of the submission.
+
+# screen recording (upload separately, do not push a large video to git)
+*.mp4
+*.mkv
+
+# editors / os
+.idea/
+.vscode/
+.DS_Store
